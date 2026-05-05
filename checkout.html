@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Checkout</title>
+</head>
+<body>
+   <header>
+        <h2>
+            <a href="" class="logo">TechNova</a> 
+        </h2>
+        <ul>
+           <li> <a href="index.html" class="active">Home</a> </li>
+           <li> <a href="products.html">Products</a> </li> 
+           <li> <a href="cart.html">My Cart</a> </li>
+           <li> <a href="login.html">Log In</a> </li>
+           <li> <a href="register.html">Register</a> </li>
+           <li> <a href="contact.html">Contact Us</a> </li>
+           <li><button id="mode">🌙</button></li>
+        </ul>
+    </header>
+
+    <h1 class="checkout">Checkout</h1>
+    
+    <div class="container">
+      <div class="left">
+        <h2>Billing details</h2>
+        <input type="text" placeholder="Full Name" />
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Phone" />
+        <input type="text" placeholder="Address">
+        <input type="text" id="city" list="cities" placeholder="Select City">
+        <datalist id="cities">
+            <option value="Cairo">
+            <option value="Giza">
+            <option value="Alexandria">
+            <option value="Mansoura">
+            <option value="Assiut">
+            <option value="Matruh">
+        </datalist>
+           <h3>Shipping Method</h3>
+             <label><input type="radio" name="shipping" value="100">Standard (100)</label>
+             <label><input type="radio" name="shipping" value="150">Express (150)</label>
+             
+             <h3>Payment Method</h3>
+             <label><input type="radio" name="payment" value="cash">Cash</label>
+            <label><input type="radio" name="payment" value="card">Card</label>
+            <div id="carddetails">
+                 <input type="text" placeholder="Card Number">
+                <input type="text" placeholder="Expiry Date">
+                <input type="text" placeholder="CVV">
+            </div>
+      </div>
+      <div class="right">
+        <h2>Order Summary</h2>
+        <div id="orderproduct"></div>
+        <div id="Summary"> </div>
+        <p>Subtotal : <span id="Subtotal"></span></p>
+        <p>ShippingPrice : <span id="ShippingPrice"></span></p>
+        <h3>Total : <span id="total"></span></h3>
+      </div>
+    </div>
+    
+    <button class="placeorder" onclick="placeOrder()">Place Order</button>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-column">
+              <h3>Tech Nova</h3>
+              <p>Your best place for electronics.</p>
+              <p>Best prices & Latest devices</p>
+            </div>
+            <div class="footer-column">
+              <h4>Shop</h4>
+              <ul>
+                <li><a href="products.html">All Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Check out</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>support</h4>
+              <ul>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Account</h4>
+              <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="Register.html">Register</a></li>
+                <li><a href="profile.html">My profile</a></li>
+              </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechNova — Built for the IT Course Project. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

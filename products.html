@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Store</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <h2>
+            <a href="" class="logo">TechNova</a>
+        </h2>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="login.html">Log In</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+         <li><button id="mode">🌙</button></li>
+        </div>
+    </header>
+
+    <div class="filters">
+        <button onclick="filterProducts('all')">All</button>
+        <button onclick="filterProducts('laptop')">Laptops</button>
+        <button onclick="filterProducts('mobile')">Mobiles</button>
+        <button onclick="filterProducts('headphones')">Headphones</button>
+        <button onclick="filterProducts('Smart-Watch')">Smart Watch</button>
+        <button onclick="filterProducts('accessory')">Accessories</button>
+    </div>
+
+    <section class="products">
+        <div class="card laptop">
+            <h2>Laptop HP Pro Book X360 11 G5</h2>	
+            <img src="lab1.jpeg" alt="Laptop" width="250">
+            <p class="price">$900</p>
+            <button onclick="openProduct(1)">View Details</button>
+        </div>
+        
+        <div class="card laptop">
+            <h2>Laptop Hp EliteBook 840</h2>	
+            <img src="lab2.jpeg" alt="Laptop" width="250">
+            <p class="price">$1,200</p>
+            <button onclick="openProduct(2)">View Details</button>
+        </div>
+
+        <div class="card mobile">
+            <h2>Iphone 16</h2>
+            <img src="phone1.jpeg" alt="Smartphone" width="250">
+            <p class="price">$650</p>
+            <button onclick="openProduct(3)">View Details</button>
+        </div>
+
+        <div class="card headphones">
+            <h2>Headphone Redmi</h2>
+            <img src="head1.jpeg" alt="Headphones" width="250">
+            <p class="price">$120</p>
+            <button onclick="openProduct(4)">View Details</button>
+        </div>
+
+        <div class="card laptop">
+            <h2>HP ProBook 640 G3</h2>	
+            <img src="lab3.jpeg" alt="Laptop" width="250">
+            <p class="price">$800</p>
+            <button onclick="openProduct(5)">View Details</button>
+        </div>
+        
+        <div class="card Smart-Watch">
+            <h2>Smart Watch HUAWEI</h2>
+            <img src="watch1.jpeg" alt="Smart Watch" width="250">
+            <p class="price">$250</p>
+            <button onclick="openProduct(6)">View Details</button>
+        </div>
+
+        <div class="card headphones">
+            <h2>Sony WH-CH720N</h2>
+            <img src="head2.jpeg" alt="Headphones" width="250">
+            <p class="price">$220</p>
+            <button onclick="openProduct(7)">View Details</button>
+        </div>
+
+        <div class="card accessory">
+            <h2>Power Bank</h2>
+            <img src="power.jpeg" alt="Power Bank" width="250">
+            <p class="price">$30</p>
+            <button onclick="openProduct(8)">View Details</button>
+        </div>
+
+        <div class="card laptop">
+            <h2>HP ZBook Studio</h2>	
+            <img src="lab4.jpeg" alt="Laptop" width="250">
+            <p class="price">$1,500</p>
+            <button onclick="openProduct(9)">View Details</button>
+        </div>
+
+        <div class="card mobile">
+            <h2>Oppo Reno 7</h2>
+            <img src="phone3.jpeg" alt="Smartphone" width="250">
+            <p class="price">$750</p>
+            <button onclick="openProduct(10)">View Details</button>
+        </div>
+
+        <div class="card accessory">
+            <h2>Laptop Stand</h2>
+            <img src="stand 2.jpeg" alt="Laptop Stand" width="250">
+            <p class="price">$45</p>
+            <button onclick="openProduct(11)">View Details</button> 
+        </div>
+
+        <div class="card mobile">
+            <h2>Xiaomi Redmi Note 14 Pro</h2>
+            <img src="phone 2.jpeg" alt="Smartphone" width="250">
+            <p class="price">$750</p>
+            <button onclick="openProduct(12)">View Details</button>
+        </div>
+        
+        <div class="card accessory">
+            <h2>Mechanical Keyboard</h2>
+            <img src="keyboard.jpeg" alt="Mechanical Keyboard" width="250">
+            <p class="price">$120</p>
+            <button onclick="openProduct(13)">View Details</button>
+        </div>
+        
+        <div class="card accessory">
+            <h2>Monitor Light Bar</h2>
+            <img src="stand.jpeg" alt="Monitor Light Bar" width="250">
+            <p class="price">$50</p>
+            <button onclick="openProduct(14)">View Details</button>
+        </div>
+        
+        <div class="card accessory">
+            <h2>Logitech Mx Master Mouse</h2>
+            <img src="mouse.jpeg" alt="Logitech Mx Master Mouse" width="250">
+            <p class="price">$99</p>
+            <button onclick="openProduct(15)">View Details</button>
+        </div>
+
+        <div class="card Smart-Watch">
+            <h2>SHARAV M1 Smart Watch for Men</h2>
+            <img src="watch2.jpeg" alt="Smart Watch" width="250">
+            <p class="price">$330</p>
+            <button onclick="openProduct(16)">View Details</button>
+        </div>
+    </section>
+
+    <h2 class="compare-title">Laptop Comparison</h2>
+    <table class="compare-table" border="1" style="width:95%; margin:auto; border-collapse:collapse; text-align:center;">
+        <tr>
+            <th rowspan="2">Laptop Model</th>
+            <th colspan="4">Specifications</th>
+        </tr>
+        <tr>
+            <th>Price</th>
+            <th>Performance</th>
+            <th>Use Case</th>
+            <th>Category</th>
+        </tr>
+        <tr>
+            <td>HP ProBook X360 11 G5</td>
+            <td>$900</td>
+            <td>High</td>
+            <td>Study / Programming / Office</td>
+            <td rowspan="4">Business Laptops</td>
+        </tr>
+        <tr>
+            <td>HP EliteBook 840</td>
+            <td>$1,200</td>
+            <td>High</td>
+            <td>Business / Work / Productivity</td>
+        </tr>
+        <tr>
+            <td>HP ProBook 640 G3</td>
+            <td>$800</td>
+            <td>Medium</td>
+            <td>Office / Study / Daily Use</td>
+        </tr>
+        <tr>
+            <td>HP ZBook Studio</td>
+            <td>$1,500</td>
+            <td>Very High</td>
+            <td>Design / Engineering / Heavy Work</td>
+        </tr>
+    </table>
+     
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-column">
+              <h3>Tech Nova</h3>
+              <p>Your best place for electronics.</p>
+              <p>Best prices & Latest devices</p>
+            </div>
+            <div class="footer-column">
+              <h4>Shop</h4>
+              <ul>
+                <li><a href="products.html">All Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Check out</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>support</h4>
+              <ul>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Account</h4>
+              <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="Register.html">Register</a></li>
+                <li><a href="profile.html">My profile</a></li>
+              </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechNova — Built for the IT Course Project. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

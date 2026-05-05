@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Log In</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="script.js" defer></script> 
+</head>
+<body class="body-log">
+    <header>
+        <h2>
+            <a href="" class="logo">TechNova</a>
+        </h2>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="login.html" class="active">Log In</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <li><button id="mode">🌙</button></li>
+    </header>
+
+    <main class="main-log">
+        <div class="container" style="display: flex; justify-content: center; padding: 60px 20px;">
+            <div class="form" style="width: 100%; max-width: 450px;">
+                <form action="" method="post" class="form-log">
+                    <h2>Log In</h2>
+                    
+                    <input type="email" id="email" name="email" required placeholder="Email">
+                    <input type="password" id="pass" name="password" required minlength="7" placeholder="Password">
+                    
+                    <div class="butt" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <button type="submit">Log In</button>
+                        <button type="reset">Reset</button>
+                    </div>
+                    
+                    <p class="quast" style="margin-top: 20px;">Don't have an account? <a href="register.html">Register</a></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-column">
+                <h3>Tech Nova</h3>
+                <p>Your best place for electronics.</p>
+                <p>Best prices & Latest devices</p>
+            </div>
+            <div class="footer-column">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="checkout.html">Check out</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>support</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Account</h4>
+                <ul>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="profile.html">My profile</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechNova — Built for the IT Course Project. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
